@@ -4,100 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>GHA SRL — Software for accounting firms</title>
+<title>GHA SRL</title>
+<script>
+  // Old links to sections of the previous page (#terms, #privacy, ...) now open the terms page.
+  if (/^#(service|billing|terms|privacy|contact)$/.test(location.hash)) {
+    location.replace("terms.html" + location.hash);
+  }
+</script>
 <style>
-  :root { --ink:#1F2A44; --muted:#5b6475; --line:#e4e7ec; --bg:#fafaf8; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:16px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
-  header, main, footer { max-width:760px; margin:0 auto; padding:0 24px; }
-  header { padding-top:40px; padding-bottom:16px; border-bottom:1px solid var(--line); }
-  header img { height:40px; display:block; }
-  nav { margin-top:16px; font-size:14px; }
-  nav a { color:var(--muted); margin-right:18px; text-decoration:none; }
-  nav a:hover { color:var(--ink); }
-  h1 { font-size:28px; line-height:1.25; margin:40px 0 8px; }
-  h2 { font-size:20px; margin:44px 0 8px; padding-top:8px; }
-  h3 { font-size:16px; margin:20px 0 4px; }
-  p, li { color:#2c3548; }
-  .lead { font-size:18px; color:var(--muted); margin-top:0; }
-  section { border-bottom:1px solid var(--line); padding-bottom:24px; }
-  ul { padding-left:20px; }
-  footer { padding-top:24px; padding-bottom:48px; font-size:13px; color:var(--muted); }
-  a { color:var(--ink); }
+  html, body { height:100%; margin:0; }
+  body { display:flex; flex-direction:column; background:#fafaf8; color:#1F2A44;
+         font:16px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; text-align:center; }
+  main img { width:200px; height:auto; }
+  main p { margin:40px 0 0; font-size:18px; color:#5b6475; letter-spacing:.01em; }
+  footer { padding:24px; text-align:center; font-size:13px; }
+  footer a { color:#8a91a0; text-decoration:none; }
+  footer a:hover { color:#1F2A44; text-decoration:underline; }
 </style>
 </head>
 <body>
-<header>
-  <img src="logo.svg" alt="GHA Tailored AI Tools">
-  <nav>
-    <a href="#service">Service</a>
-    <a href="#billing">Pricing &amp; billing</a>
-    <a href="#terms">Terms</a>
-    <a href="#privacy">Privacy</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
 <main>
-<h1>Software tools for accounting firms</h1>
-<p class="lead">GHA SRL builds and operates tailored, AI-assisted software that helps accounting and tax firms prepare their bookkeeping, tax and payroll work faster, with every result checked before use.</p>
-
-<section id="service">
-<h2>Service</h2>
-<p>We provide a monthly software subscription, set up for each firm. Depending on the plan, it covers:</p>
-<ul>
-  <li>reading bank and credit card statements and preparing entries for the firm's accounting software;</li>
-  <li>checking the books before tax preparation and preparing data for the firm's tax software;</li>
-  <li>preparing payroll data for the firm's payroll software;</li>
-  <li>installation, configuration and support.</li>
-</ul>
-<p>The software suggests entries and flags issues. It does not provide accounting, tax or legal advice: the firm reviews every output and remains responsible for its work.</p>
-</section>
-
-<section id="billing">
-<h2>Pricing &amp; billing</h2>
-<ul>
-  <li>The service is sold to businesses only, by monthly subscription in US dollars. The price, the included volume and the start date are set out in each customer's signed order form.</li>
-  <li>Payments are processed by our payment provider, Mollie. When signing, the customer saves a card for future payments; saving the card costs nothing.</li>
-  <li>Monthly fees are charged in advance by card, from the start date stated in the order form.</li>
-</ul>
-<h3>Cancellation and refunds</h3>
-<p>The customer may cancel as provided in its order form and agreement. Cancellation stops future charges. Fees already charged for a started month are not refunded, unless the agreement states otherwise or the law requires it. Billing questions: see <a href="#contact">Contact</a>; we answer within two business days.</p>
-</section>
-
-<section id="terms">
-<h2>Terms</h2>
-<p>Each customer signs a written agreement with GHA SRL (a master services agreement and an order form). That signed agreement governs the service and prevails over this page. In summary:</p>
-<ul>
-  <li><strong>Use.</strong> The service is for the customer's internal business use.</li>
-  <li><strong>Customer data.</strong> The customer keeps all rights in its data and owns the outputs. GHA SRL uses customer data only to provide the service.</li>
-  <li><strong>No professional advice.</strong> Outputs are suggestions that the customer reviews before use.</li>
-  <li><strong>Liability.</strong> Limited as set out in the signed agreement.</li>
-  <li><strong>Changes.</strong> New products or services are added only by a new signed order form.</li>
-</ul>
-</section>
-
-<section id="privacy">
-<h2>Privacy</h2>
-<p>GHA SRL is the provider of the service. For data that customers entrust to us about their own clients, we act on the customer's instructions under a signed confidentiality and data protection agreement.</p>
-<ul>
-  <li><strong>What we use:</strong> only the documents and data the customer provides for the service, and contact details of the customer's staff.</li>
-  <li><strong>Who sees it:</strong> only the team members working on the customer's project, all bound by confidentiality, and service providers (such as hosting and AI providers) bound by written data protection terms that do not allow them to train AI models on customer data.</li>
-  <li><strong>How long:</strong> only as long as needed for the service. When the service ends, or earlier on request, we delete customer data, except copies the law requires us to keep.</li>
-  <li><strong>Payments:</strong> card details are handled by Mollie; we do not store full card numbers.</li>
-  <li><strong>Security incidents:</strong> if we become aware of unauthorized access to customer data, we tell the customer without undue delay.</li>
-  <li><strong>Your rights:</strong> to access, correct or delete personal data, write to us (see <a href="#contact">Contact</a>).</li>
-</ul>
-</section>
-
-<section id="contact">
-<h2>Contact</h2>
-<p><strong>GHA SRL</strong><br>
-Chaussée d'Enghien 158, 1480 Tubize, Belgium<br>
-Company no. 1017.696.878 (RPM Brabant wallon)</p>
-</section>
+  <img src="logo.svg" alt="GHA Tailored AI Tools">
+  <p>Thank you for your trust.</p>
 </main>
-
-<footer>© 2026 GHA SRL. This page describes a business-to-business service.</footer>
+<footer><a href="terms.html">Terms &amp; privacy</a></footer>
 </body>
 </html>
